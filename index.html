@@ -50,25 +50,17 @@
       animation: fadeIn 0.7s ease-out;
     }
 
-    /* Logo / Avatar Baru Synves Studio */
+    /* Logo / Avatar menggunakan file aset gambar */
     .avatar {
-      width: 96px;
-      height: 96px;
+      width: 104px;
+      height: 104px;
       border-radius: 50%;
-      background: linear-gradient(145deg, rgba(56, 189, 248, 0.15), rgba(129, 140, 248, 0.15));
-      display: flex;
-      justify-content: center;
-      align-items: center;
+      background-color: #ffffff;
+      object-fit: contain;
+      padding: 12px;
       margin-bottom: 16px;
       box-shadow: 0 0 28px rgba(56, 189, 248, 0.25);
-      border: 2px solid rgba(56, 189, 248, 0.35);
-      backdrop-filter: blur(10px);
-    }
-
-    .avatar svg {
-      width: 52px;
-      height: 52px;
-      filter: drop-shadow(0 2px 8px rgba(56, 189, 248, 0.4));
+      border: 3px solid rgba(255, 255, 255, 0.2);
     }
 
     .brand-name {
@@ -211,15 +203,8 @@
 <body>
 
   <main class="container">
-    <!-- Logo Simbol Synves Studio (Vektor SVG Tajam) -->
-    <div class="avatar">
-      <svg viewBox="0 0 120 160" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <!-- Bagian Kanan Atas -->
-        <path d="M84 14H106L74 52L99 69C102 71 102 75 100 78L77 109C76 105 74 102 70 99L48 84L65 61L52 52C49 50 49 46 51 43L84 14Z" fill="#f8fafc"/>
-        <!-- Bagian Kiri Bawah -->
-        <path d="M36 146H14L46 108L21 91C18 89 18 85 20 82L43 51C44 55 46 58 50 61L72 76L55 99L68 108C71 110 71 114 69 117L36 146Z" fill="#38bdf8"/>
-      </svg>
-    </div>
+    <!-- Memanggil file aset logo Anda -->
+    <img src="logo.jpeg" alt="Synves Studio Logo" class="avatar">
 
     <h1 class="brand-name">
       Synves
